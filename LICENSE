@@ -1,12 +1,36 @@
-Budget Tools — Licence v1
+﻿Budget Tools — License v2
 
-Copyright © 2026 Yerou. Tous droits réservés.
-Contact : admin@arantxa.fr
+Copyright © 2026-2036 Yerou. All rights reserved.
+Contact: admin@arantxa.fr, or from the tool (Options › Version).
 
-1. Usage gratuit pour un usage personnel ou non commercial, y compris par une association ou une organisation à but non lucratif.
-2. Copie et redistribution autorisées sans modification, à condition de joindre cette mention de copyright et ce texte de licence.
-3. Modification interdite sans accord écrit du titulaire.
-4. Revente et usage commercial interdits sans accord écrit du titulaire (y compris l'intégration dans un produit vendu ou un service facturé).
-5. L'outil est fourni « en l'état », sans garantie d'aucune sorte, expresse ou implicite. Le titulaire ne répond pas des dommages directs ou indirects liés à son utilisation, dans la mesure permise par la loi.
+All rights reserved. No rights are granted by default.
 
-Les bibliothèques et sources de données tierces restent soumises à leur propre licence : voir docs/THIRD-PARTY-NOTICES.md.
+1. Use
+Budget Tools and its modules may be used free of charge for any non-commercial purpose: individuals, associations, NGOs and non-profit organizations. Donations (Buy Me a Coffee) are voluntary and grant no additional rights.
+
+2. Distribution
+Budget Tools and its modules may only be downloaded from their official source (the Budget-Tools-Releases GitHub repository and the updates built into the tool). Any redistribution, public copy, upload to another site, mirror or inclusion in another distribution is prohibited without the prior written consent of the copyright holder.
+
+3. Attribution
+Any mention, screenshot, presentation or publication about Budget Tools must credit "Budget Tools — Yerou" and link to the official source. Removing, hiding or altering the copyright notice, the name of the tool or the name of its author is prohibited.
+
+4. Modification, resale and commercial use
+The following are prohibited without the prior written consent of the copyright holder:
+- any modification of the software, its code or its files, as well as decompilation or reverse engineering, except to the extent expressly permitted by law;
+- any resale, including integration into a product sold or a service charged for;
+- any commercial use.
+
+5. Appropriate use
+Budget Tools is intended for managing your own budget, or that of people who have authorized you to do so. It must not be used for illegal purposes, to view or store other people's data without authorization, or to harm third parties or infringe their rights. The user is solely responsible for the use they make of it.
+
+6. Reservation against text and data mining and AI training
+The copyright holder expressly reserves all rights against text and data mining (TDM) within the meaning of Directive (EU) 2019/790, and against any use of the software, its code, its documentation or its content to train, evaluate or feed an artificial intelligence model.
+
+7. Warranty and liability
+The software is provided "as is", without warranty of any kind, express or implied. The copyright holder is not liable for any direct or indirect damage arising from its use, to the extent permitted by law.
+
+8. Third-party libraries
+Each library and data source remains subject to its own license. The required notices appear in the "Sources and licenses" window of the tool and in docs/THIRD-PARTY-NOTICES.md.
+
+9. Versions
+These terms apply version by version: a copy already distributed remains governed by the terms under which it was provided. Any change of terms results in a new license number. License v2 (from version 1.3.2 of the tool) replaces License v1: redistribution is no longer permitted, and attribution and appropriate use are specified.

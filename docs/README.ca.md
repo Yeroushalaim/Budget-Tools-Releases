@@ -7,7 +7,7 @@
 <h1 align="center">Budget Tools</h1>
 
 <p align="center"><b>Pressupost personal per a Windows, amb estil Material Design</b><br>
-<!-- version -->Versió 1.3.1 «Fugger» estable<!-- /version --></p>
+<!-- version -->Versió 1.3.2 «Fugger» estable<!-- /version --></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-E70052?style=flat-square" alt="Windows 10 | 11">
@@ -51,7 +51,7 @@ Budget Tools reuneix els vostres comptes bancaris, factures, subscripcions, ingr
 | Pàgina | Què fa |
 |---|---|
 | **Comptes** | Comptes corrents, estalvi, targetes i PayPal, en les principals divises; transferències, targetes vinculades, arxivament |
-| **Moviments** | Categories, cerca, despeses per categoria, transferències entre comptes |
+| **Moviments** | Categories, cerca, modificació, eliminació amb desfer, despeses per categoria, transferències entre comptes |
 | **Importació** | Extractes bancaris sense duplicats, amb control del saldo i anul·lació d'una importació |
 | **Previsió** | Pressupost previst per categoria, per a tots els mesos o un de concret, comparat amb el real |
 | **Contractes i subscripcions** | Venciments, terminis de preavís, detecció de càrrecs periòdics |
@@ -62,7 +62,7 @@ Budget Tools reuneix els vostres comptes bancaris, factures, subscripcions, ingr
 - **Gestió en parella** (desactivada per defecte): despeses compartides repartides entre dues persones.
 - **Còpies de seguretat**: abans de cada importació, cada setmana i quan vulgueu, amb còpia en una segona carpeta (memòria USB, NAS, OneDrive).
 - **Barra de notícies**: ciberatacs contra bancs i asseguradores, i fins a 5 canals RSS o Atom a la vostra elecció.
-- **Actualitzacions**: es cerquen des de l'eina; el fitxer es comprova amb la seva empremta SHA-256.
+- **Actualitzacions**: manuals o automàtiques; el fitxer es comprova amb la seva empremta SHA-256.
 
 ### 🧩 Mòduls
 
@@ -155,7 +155,7 @@ dotnet publish src/BudgetTools.App/BudgetTools.App.csproj -c Release -r win-x64 
 
 ## ⚖ Llicència
 
-Budget Tools es publica amb la **Llicència v1**: tots els drets reservats, gratuït per a ús personal o no comercial, incloses les associacions i organitzacions sense ànim de lucre. Es poden compartir còpies sense modificar juntament amb la llicència. La modificació, la revenda i l'ús comercial requereixen un acord per escrit. L'eina s'ofereix «tal com és», sense garantia. Vegeu [LICENSE](../LICENSE) (en francès).
+Budget Tools es publica amb la **Llicència v2**: tots els drets reservats, gratuït per a qualsevol ús no comercial (particulars, associacions, ONG), baixada només des de la font oficial (sense redistribució), atribució obligatòria («Budget Tools — Yerou»), sense modificació ni revenda sense acord per escrit, i reserva davant la mineria de dades i l'entrenament d'IA. L'eina s'ofereix «tal com és», sense garantia. Vegeu [LICENSE.ca.md](LICENSE.ca.md). També en [English](../LICENSE) · [Français](LICENSE.fr.md) · [Español](LICENSE.es.md).
 
 ## 📚 Fonts i llicències
 
@@ -165,7 +165,7 @@ Budget Tools fa servir aquests serveis i dades externs, respectant-ne les condic
 - **CoinGecko**: cotitzacions de criptomonedes (dades proporcionades per CoinGecko).
 - **XAUS** (xaus.com): cotitzacions indicatives de l'or i la plata.
 - **OANDA**, **Twelve Data**, **Alpha Vantage**, **Finnhub**: borsa i Forex, amb la vostra pròpia clau.
-- **Security Magazine**, **The Hacker News**, **ZATAZ**: titulars de la barra de notícies.
+- **Security Magazine**, **The Hacker News**, **SecurityWeek**, **ZATAZ**: titulars de la barra de notícies.
 - Integrats: **Material Design In XAML Toolkit**, **ClosedXML**, **ExcelDataReader**, **BouncyCastle**, **.NET** (MIT), **SQLite** (domini públic).
 
 Llista completa: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) (en francès).

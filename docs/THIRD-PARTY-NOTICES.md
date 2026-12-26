@@ -29,7 +29,7 @@ Licences relevées dans les métadonnées officielles des paquets NuGet (déclar
 | Twelve Data (https://twelvedata.com/) | Bourse et Forex en direct (modules Bourse et Forex) | Clé d'API personnelle ; offre gratuite pour un usage personnel. |
 | Alpha Vantage (https://www.alphavantage.co/) | Bourse (module Bourse) | Clé d'API personnelle ; offre gratuite limitée à 25 requêtes par jour. |
 | Finnhub (https://finnhub.io/) | Bourse (module Bourse) | Clé d'API personnelle ; offre gratuite pour un usage personnel. |
-| Security Magazine, The Hacker News, ZATAZ (flux RSS publics) | Barre d'actualités : cyberattaques contre les banques et les assurances | Contenus de leurs éditeurs. Seuls le titre, la date, la source et le lien vers l'article sont affichés ; rien n'est conservé ni redistribué. Une lecture par heure au plus, désactivable. |
+| Security Magazine, The Hacker News, SecurityWeek, ZATAZ (en français seulement) (flux RSS publics) | Barre d'actualités : cyberattaques contre les banques et les assurances | Contenus de leurs éditeurs. Seuls le titre, la date, la source et le lien vers l'article sont affichés ; les titres retenus sont gardés 30 jours sur le PC de l'utilisateur, rien n'est redistribué. Une lecture par heure au plus, désactivable. |
 
 Aucune clé n'est fournie avec Budget Tools.
 

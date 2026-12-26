@@ -7,7 +7,7 @@
 <h1 align="center">Budget Tools</h1>
 
 <p align="center"><b>Presupuesto personal para Windows, con estilo Material Design</b><br>
-<!-- version -->Versión 1.3.1 «Fugger» estable<!-- /version --></p>
+<!-- version -->Versión 1.3.2 «Fugger» estable<!-- /version --></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-E70052?style=flat-square" alt="Windows 10 | 11">
@@ -51,7 +51,7 @@ Budget Tools reúne sus cuentas bancarias, facturas, suscripciones, ingresos, vi
 | Página | Qué hace |
 |---|---|
 | **Cuentas** | Cuentas corrientes, ahorro, tarjetas y PayPal, en las principales divisas; transferencias, tarjetas vinculadas, archivado |
-| **Movimientos** | Categorías, búsqueda, gastos por categoría, transferencias entre cuentas |
+| **Movimientos** | Categorías, búsqueda, modificación, eliminación con deshacer, gastos por categoría, transferencias entre cuentas |
 | **Importación** | Extractos bancarios sin duplicados, con control del saldo y anulación de una importación |
 | **Previsión** | Presupuesto previsto por categoría, para todos los meses o uno concreto, comparado con lo real |
 | **Contratos y suscripciones** | Vencimientos, plazos de preaviso, detección de cargos periódicos |
@@ -62,7 +62,7 @@ Budget Tools reúne sus cuentas bancarias, facturas, suscripciones, ingresos, vi
 - **Gestión en pareja** (desactivada por defecto): gastos compartidos repartidos entre dos personas.
 - **Copias de seguridad**: antes de cada importación, cada semana y cuando quiera, con copia en una segunda carpeta (memoria USB, NAS, OneDrive).
 - **Barra de noticias**: ciberataques contra bancos y aseguradoras, y hasta 5 canales RSS o Atom a su elección.
-- **Actualizaciones**: se buscan desde la herramienta; el archivo se comprueba con su huella SHA-256.
+- **Actualizaciones**: manuales o automáticas; el archivo se comprueba con su huella SHA-256.
 
 ### 🧩 Módulos
 
@@ -155,7 +155,7 @@ dotnet publish src/BudgetTools.App/BudgetTools.App.csproj -c Release -r win-x64 
 
 ## ⚖ Licencia
 
-Budget Tools se publica con la **Licencia v1**: todos los derechos reservados, gratuito para uso personal o no comercial, incluidas las asociaciones y organizaciones sin ánimo de lucro. Se pueden compartir copias sin modificar junto con la licencia. La modificación, la reventa y el uso comercial requieren un acuerdo por escrito. La herramienta se ofrece «tal cual», sin garantía. Ver [LICENSE](../LICENSE) (en francés).
+Budget Tools se publica con la **Licencia v2**: todos los derechos reservados, gratuito para cualquier uso no comercial (particulares, asociaciones, ONG), descarga solo desde la fuente oficial (sin redistribución), atribución obligatoria («Budget Tools — Yerou»), sin modificación ni reventa sin acuerdo por escrito, y reserva frente a la minería de datos y el entrenamiento de IA. La herramienta se ofrece «tal cual», sin garantía. Ver [LICENSE.es.md](LICENSE.es.md). También en [English](../LICENSE) · [Français](LICENSE.fr.md) · [Català](LICENSE.ca.md).
 
 ## 📚 Fuentes y licencias
 
@@ -165,7 +165,7 @@ Budget Tools utiliza estos servicios y datos externos, respetando sus condicione
 - **CoinGecko**: cotizaciones de criptomonedas (datos proporcionados por CoinGecko).
 - **XAUS** (xaus.com): cotizaciones indicativas del oro y la plata.
 - **OANDA**, **Twelve Data**, **Alpha Vantage**, **Finnhub**: bolsa y Forex, con su propia clave.
-- **Security Magazine**, **The Hacker News**, **ZATAZ**: titulares de la barra de noticias.
+- **Security Magazine**, **The Hacker News**, **SecurityWeek**, **ZATAZ**: titulares de la barra de noticias.
 - Integrados: **Material Design In XAML Toolkit**, **ClosedXML**, **ExcelDataReader**, **BouncyCastle**, **.NET** (MIT), **SQLite** (dominio público).
 
 Lista completa: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) (en francés).

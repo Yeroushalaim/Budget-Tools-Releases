@@ -7,7 +7,7 @@
 <h1 align="center">Budget Tools</h1>
 
 <p align="center"><b>Personal budget for Windows, in Material Design style</b><br>
-<!-- version -->Version 1.3.2 "Fugger" stable<!-- /version --></p>
+<!-- version -->Version 1.5.0 "Fugger" stable<!-- /version --></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-E70052?style=flat-square" alt="Windows 10 | 11">
@@ -50,7 +50,7 @@ Budget Tools brings your bank accounts, bills, subscriptions, income, trips and 
 
 | Page | What it does |
 |---|---|
-| **Accounts** | Current accounts, savings, cards and PayPal, in the main currencies; transfers, linked cards, archiving |
+| **Accounts** | Current accounts, savings, cards and PayPal, in the main currencies; transfers, linked cards (immediate or deferred debit, instalments), archiving |
 | **Transactions** | Categories, search, editing, deletion with undo, expenses by category, transfers between accounts |
 | **Import** | Bank statements without duplicates, with balance check and cancellation of an import |
 | **Forecast** | Planned budget by category, for every month or a specific one, compared with the actual amounts |
@@ -61,12 +61,12 @@ Budget Tools brings your bank accounts, bills, subscriptions, income, trips and 
 
 - **Two-person budgeting** (off by default): shared expenses split between two people.
 - **Backups**: before each import, every week and on demand, with a copy in a second folder (USB stick, NAS, OneDrive).
-- **News bar**: cyberattacks on banks and insurers, and up to 5 RSS or Atom feeds of your choice.
+- **Scrolling ticker**: your prices, then news on cyberattacks on banks and insurers, and up to 5 RSS or Atom feeds of your choice.
 - **Updates**: manual or automatic, file verified by its SHA-256 checksum.
 
 ### 🧩 Modules
 
-Install only the ones you need from **Options › Modules**. They keep one year of history, with charts and price alerts.
+Install only the ones you need from **Options › Modules**. Price modules keep one year of history, with charts and alerts.
 
 | Module | Content | Data |
 |---|---|---|
@@ -75,8 +75,14 @@ Install only the ones you need from **Options › Modules**. They keep one year 
 | **Gold and silver** | Bars and coins, value of the metal or market price | XAUS, no key |
 | **Stock market** | Indices, stocks and portfolio | Twelve Data, Alpha Vantage or Finnhub, with your key |
 | **Forex** | Currency pairs, live prices, candlesticks | ECB without a key; OANDA or Twelve Data live, with your key |
+| **Loans and mortgages** | Fixed, variable or mixed rate, full schedule, early repayment, Euribor chart | ECB, no key |
+| **Taxes** | Estimate of income tax on salaries and pensions in Spain and France, savings ideas, dates and official links | Rules included, updated separately |
+| **Self-employment** | Invoices and expenses, modelos 303, 130, 115, 390, 180 and 347 in Spain, micro-entrepreneur in France | Your entries and statements |
+| **Retirement and entitlements** | Retirement dates, estimated pensions, savings goal, 33 guides and reminders, in France and Spain | Guides included, updated separately |
 
 The **Investments** page brings stocks, cryptocurrencies, gold and silver together: value, gain, dividends and share of each holding.
+
+The Taxes, Self-employment and Retirement modules give estimates, not professional advice: check before filing or deciding.
 
 ### 🏦 Statements that can be imported
 
@@ -86,9 +92,9 @@ The **Investments** page brings stocks, cryptocurrencies, gold and silver togeth
 | CaixaBank, VISA card | Bank export | Checked on a real statement |
 | Société Générale (France) | .xls | Checked on a real statement |
 | PayPal | .csv | Checked on a real statement |
-| Other banks | OFX, QIF or the Excel template provided | Standard formats |
+| Other banks | OFX, QIF, CSV, Excel or the template provided | OFX and QIF standard; columns to check for CSV and Excel |
 
-CIC and Google Pay are not supported yet.
+CSV and Excel statements from other banks go through an import assistant. A bank can also be connected with your own Enable Banking key, read-only. Google Pay is not supported.
 
 ## 🔒 Security of your data
 

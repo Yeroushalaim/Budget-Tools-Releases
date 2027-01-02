@@ -7,7 +7,7 @@
 <h1 align="center">Budget Tools</h1>
 
 <p align="center"><b>Budget personnel pour Windows, au style Material Design</b><br>
-<!-- version -->Version 1.3.2 « Fugger » stable<!-- /version --></p>
+<!-- version -->Version 1.5.0 « Fugger » stable<!-- /version --></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-E70052?style=flat-square" alt="Windows 10 | 11">
@@ -50,7 +50,7 @@ Budget Tools réunit vos comptes bancaires, factures, abonnements, revenus, voya
 
 | Page | Ce qu'elle fait |
 |---|---|
-| **Comptes** | Comptes courants, épargne, cartes et PayPal, dans les principales devises ; virements, cartes liées, archivage |
+| **Comptes** | Comptes courants, épargne, cartes et PayPal, dans les principales devises ; virements, cartes liées (débit immédiat ou différé, achats en plusieurs mois), archivage |
 | **Opérations** | Catégories, recherche, modification, suppression avec annulation, dépenses par catégorie, transferts entre comptes |
 | **Import** | Relevés bancaires sans doublon, avec contrôle du solde et annulation d'un import |
 | **Prévisionnel** | Budget prévu par catégorie, pour tous les mois ou un mois précis, comparé au réel |
@@ -61,12 +61,12 @@ Budget Tools réunit vos comptes bancaires, factures, abonnements, revenus, voya
 
 - **Gestion à deux** (désactivée par défaut) : charges partagées réparties entre deux personnes.
 - **Sauvegardes** : avant chaque import, chaque semaine et à la demande, avec copie dans un second dossier (clé USB, NAS, OneDrive).
-- **Barre d'actualités** : cyberattaques contre les banques et les assurances, et jusqu'à 5 flux RSS ou Atom de votre choix.
+- **Barre défilante** : vos cours, puis les cyberattaques contre les banques et les assurances, et jusqu'à 5 flux RSS ou Atom de votre choix.
 - **Mises à jour** : manuelles ou automatiques, fichier vérifié par son empreinte SHA-256.
 
 ### 🧩 Modules
 
-Installez seulement ceux dont vous avez besoin, depuis **Options › Modules**. Ils gardent un an d'historique, avec graphiques et alertes de cours.
+Installez seulement ceux dont vous avez besoin, depuis **Options › Modules**. Les modules de cours gardent un an d'historique, avec graphiques et alertes.
 
 | Module | Contenu | Données |
 |---|---|---|
@@ -75,8 +75,14 @@ Installez seulement ceux dont vous avez besoin, depuis **Options › Modules**. 
 | **Or et argent** | Lingots et pièces, valeur du métal ou prix de marché | XAUS, sans clé |
 | **Bourse** | Indices, actions et portefeuille | Twelve Data, Alpha Vantage ou Finnhub, avec votre clé |
 | **Forex** | Paires de devises, cours en direct, chandeliers | BCE sans clé ; OANDA ou Twelve Data en direct, avec votre clé |
+| **Prêts et hypothèques** | Taux fixe, variable ou mixte, tableau complet, remboursement anticipé, graphique de l'Euribor | BCE, sans clé |
+| **Impôts** | Estimation de l'impôt sur les salaires et les retraites en Espagne et en France, pistes pour payer moins, dates et liens officiels | Règles fournies, mises à jour à part |
+| **Activité indépendante** | Factures et dépenses, modelos 303, 130, 115, 390, 180 et 347 en Espagne, micro-entrepreneur en France | Vos saisies et relevés |
+| **Retraite et droits** | Dates de départ, pensions estimées, objectif d'épargne, 33 fiches et rappels, en France et en Espagne | Fiches fournies, mises à jour à part |
 
 La page **Placements** réunit actions, crypto-monnaies, or et argent : valeur, gain, dividendes et part de chaque ligne.
+
+Les modules Impôts, Activité indépendante et Retraite donnent des estimations, pas un conseil professionnel : vérifiez avant de déclarer ou de décider.
 
 ### 🏦 Relevés pris en charge
 
@@ -86,9 +92,9 @@ La page **Placements** réunit actions, crypto-monnaies, or et argent : valeur, 
 | CaixaBank, carte VISA | Export de la banque | Vérifié sur un vrai relevé |
 | Société Générale (France) | .xls | Vérifié sur un vrai relevé |
 | PayPal | .csv | Vérifié sur un vrai relevé |
-| Autres banques | OFX, QIF ou modèle Excel fourni | Formats standards |
+| Autres banques | OFX, QIF, CSV, Excel ou modèle fourni | OFX et QIF standards ; colonnes à vérifier pour CSV et Excel |
 
-CIC et Google Pay ne sont pas encore pris en charge.
+Les relevés CSV et Excel des autres banques passent par un assistant d'import. Une banque peut aussi être connectée avec votre propre clé Enable Banking, en lecture seule. Google Pay n'est pas pris en charge.
 
 ## 🔒 Sécurité de vos données
 

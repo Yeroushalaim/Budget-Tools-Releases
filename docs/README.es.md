@@ -7,7 +7,7 @@
 <h1 align="center">Budget Tools</h1>
 
 <p align="center"><b>Presupuesto personal para Windows, con estilo Material Design</b><br>
-<!-- version -->Versión 1.3.2 «Fugger» estable<!-- /version --></p>
+<!-- version -->Versión 1.5.0 «Fugger» estable<!-- /version --></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-E70052?style=flat-square" alt="Windows 10 | 11">
@@ -50,7 +50,7 @@ Budget Tools reúne sus cuentas bancarias, facturas, suscripciones, ingresos, vi
 
 | Página | Qué hace |
 |---|---|
-| **Cuentas** | Cuentas corrientes, ahorro, tarjetas y PayPal, en las principales divisas; transferencias, tarjetas vinculadas, archivado |
+| **Cuentas** | Cuentas corrientes, ahorro, tarjetas y PayPal, en las principales divisas; transferencias, tarjetas vinculadas (cargo inmediato o diferido, compras aplazadas), archivado |
 | **Movimientos** | Categorías, búsqueda, modificación, eliminación con deshacer, gastos por categoría, transferencias entre cuentas |
 | **Importación** | Extractos bancarios sin duplicados, con control del saldo y anulación de una importación |
 | **Previsión** | Presupuesto previsto por categoría, para todos los meses o uno concreto, comparado con lo real |
@@ -61,12 +61,12 @@ Budget Tools reúne sus cuentas bancarias, facturas, suscripciones, ingresos, vi
 
 - **Gestión en pareja** (desactivada por defecto): gastos compartidos repartidos entre dos personas.
 - **Copias de seguridad**: antes de cada importación, cada semana y cuando quiera, con copia en una segunda carpeta (memoria USB, NAS, OneDrive).
-- **Barra de noticias**: ciberataques contra bancos y aseguradoras, y hasta 5 canales RSS o Atom a su elección.
+- **Barra desplazable**: sus cotizaciones y luego los ciberataques contra bancos y aseguradoras, y hasta 5 canales RSS o Atom a su elección.
 - **Actualizaciones**: manuales o automáticas; el archivo se comprueba con su huella SHA-256.
 
 ### 🧩 Módulos
 
-Instale solo los que necesite, desde **Opciones › Módulos**. Conservan un año de historial, con gráficos y alertas de cotización.
+Instale solo los que necesite, desde **Opciones › Módulos**. Los módulos de cotizaciones conservan un año de historial, con gráficos y alertas.
 
 | Módulo | Contenido | Datos |
 |---|---|---|
@@ -75,8 +75,14 @@ Instale solo los que necesite, desde **Opciones › Módulos**. Conservan un añ
 | **Oro y plata** | Lingotes y monedas, valor del metal o precio de mercado | XAUS, sin clave |
 | **Bolsa** | Índices, acciones y cartera | Twelve Data, Alpha Vantage o Finnhub, con su clave |
 | **Forex** | Pares de divisas, cotizaciones en directo, velas | BCE sin clave; OANDA o Twelve Data en directo, con su clave |
+| **Préstamos e hipotecas** | Tipo fijo, variable o mixto, cuadro completo, amortización anticipada, gráfico del euríbor | BCE, sin clave |
+| **Impuestos** | Estimación del impuesto sobre salarios y pensiones en España y Francia, ideas para pagar menos, fechas y enlaces oficiales | Reglas incluidas, actualizadas aparte |
+| **Actividad por cuenta propia** | Facturas y gastos, modelos 303, 130, 115, 390, 180 y 347 en España, micro-entrepreneur en Francia | Sus datos y extractos |
+| **Jubilación y derechos** | Fechas de jubilación, pensiones estimadas, objetivo de ahorro, 33 fichas y avisos, en Francia y España | Fichas incluidas, actualizadas aparte |
 
 La página **Inversiones** reúne acciones, criptomonedas, oro y plata: valor, ganancia, dividendos y peso de cada posición.
+
+Los módulos Impuestos, Actividad por cuenta propia y Jubilación dan estimaciones, no asesoramiento profesional: compruebe antes de declarar o decidir.
 
 ### 🏦 Extractos compatibles
 
@@ -86,9 +92,9 @@ La página **Inversiones** reúne acciones, criptomonedas, oro y plata: valor, g
 | CaixaBank, tarjeta VISA | Exportación del banco | Comprobado con un extracto real |
 | Société Générale (Francia) | .xls | Comprobado con un extracto real |
 | PayPal | .csv | Comprobado con un extracto real |
-| Otros bancos | OFX, QIF o la plantilla de Excel incluida | Formatos estándar |
+| Otros bancos | OFX, QIF, CSV, Excel o la plantilla incluida | OFX y QIF estándar; columnas por comprobar en CSV y Excel |
 
-CIC y Google Pay todavía no son compatibles.
+Los extractos CSV y Excel de otros bancos pasan por un asistente de importación. También se puede conectar un banco con su propia clave de Enable Banking, solo de lectura. Google Pay no es compatible.
 
 ## 🔒 Seguridad de sus datos
 

@@ -7,7 +7,7 @@
 <h1 align="center">Budget Tools</h1>
 
 <p align="center"><b>Pressupost personal per a Windows, amb estil Material Design</b><br>
-<!-- version -->Versió 1.3.2 «Fugger» estable<!-- /version --></p>
+<!-- version -->Versió 1.5.0 «Fugger» estable<!-- /version --></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-E70052?style=flat-square" alt="Windows 10 | 11">
@@ -50,7 +50,7 @@ Budget Tools reuneix els vostres comptes bancaris, factures, subscripcions, ingr
 
 | Pàgina | Què fa |
 |---|---|
-| **Comptes** | Comptes corrents, estalvi, targetes i PayPal, en les principals divises; transferències, targetes vinculades, arxivament |
+| **Comptes** | Comptes corrents, estalvi, targetes i PayPal, en les principals divises; transferències, targetes vinculades (càrrec immediat o diferit, compres ajornades), arxivament |
 | **Moviments** | Categories, cerca, modificació, eliminació amb desfer, despeses per categoria, transferències entre comptes |
 | **Importació** | Extractes bancaris sense duplicats, amb control del saldo i anul·lació d'una importació |
 | **Previsió** | Pressupost previst per categoria, per a tots els mesos o un de concret, comparat amb el real |
@@ -61,12 +61,12 @@ Budget Tools reuneix els vostres comptes bancaris, factures, subscripcions, ingr
 
 - **Gestió en parella** (desactivada per defecte): despeses compartides repartides entre dues persones.
 - **Còpies de seguretat**: abans de cada importació, cada setmana i quan vulgueu, amb còpia en una segona carpeta (memòria USB, NAS, OneDrive).
-- **Barra de notícies**: ciberatacs contra bancs i asseguradores, i fins a 5 canals RSS o Atom a la vostra elecció.
+- **Barra desfilant**: les vostres cotitzacions i després els ciberatacs contra bancs i asseguradores, i fins a 5 canals RSS o Atom a la vostra elecció.
 - **Actualitzacions**: manuals o automàtiques; el fitxer es comprova amb la seva empremta SHA-256.
 
 ### 🧩 Mòduls
 
-Instal·leu només els que necessiteu, des d'**Opcions › Mòduls**. Conserven un any d'historial, amb gràfics i alertes de cotització.
+Instal·leu només els que necessiteu, des d'**Opcions › Mòduls**. Els mòduls de cotitzacions conserven un any d'historial, amb gràfics i alertes.
 
 | Mòdul | Contingut | Dades |
 |---|---|---|
@@ -75,8 +75,14 @@ Instal·leu només els que necessiteu, des d'**Opcions › Mòduls**. Conserven 
 | **Or i plata** | Lingots i monedes, valor del metall o preu de mercat | XAUS, sense clau |
 | **Borsa** | Índexs, accions i cartera | Twelve Data, Alpha Vantage o Finnhub, amb la vostra clau |
 | **Forex** | Parells de divises, cotitzacions en directe, espelmes | BCE sense clau; OANDA o Twelve Data en directe, amb la vostra clau |
+| **Préstecs i hipoteques** | Tipus fix, variable o mixt, quadre complet, amortització anticipada, gràfic de l'euríbor | BCE, sense clau |
+| **Impostos** | Estimació de l'impost sobre salaris i pensions a Espanya i França, idees per pagar menys, dates i enllaços oficials | Regles incloses, actualitzades a part |
+| **Activitat per compte propi** | Factures i despeses, models 303, 130, 115, 390, 180 i 347 a Espanya, micro-entrepreneur a França | Les vostres dades i extractes |
+| **Jubilació i drets** | Dates de jubilació, pensions estimades, objectiu d'estalvi, 33 fitxes i avisos, a França i Espanya | Fitxes incloses, actualitzades a part |
 
 La pàgina **Inversions** reuneix accions, criptomonedes, or i plata: valor, guany, dividends i pes de cada posició.
+
+Els mòduls Impostos, Activitat per compte propi i Jubilació donen estimacions, no assessorament professional: comproveu-ho abans de declarar o decidir.
 
 ### 🏦 Extractes compatibles
 
@@ -86,9 +92,9 @@ La pàgina **Inversions** reuneix accions, criptomonedes, or i plata: valor, gua
 | CaixaBank, targeta VISA | Exportació del banc | Comprovat amb un extracte real |
 | Société Générale (França) | .xls | Comprovat amb un extracte real |
 | PayPal | .csv | Comprovat amb un extracte real |
-| Altres bancs | OFX, QIF o la plantilla d'Excel inclosa | Formats estàndard |
+| Altres bancs | OFX, QIF, CSV, Excel o la plantilla inclosa | OFX i QIF estàndard; columnes per comprovar en CSV i Excel |
 
-CIC i Google Pay encara no són compatibles.
+Els extractes CSV i Excel d'altres bancs passen per un assistent d'importació. També es pot connectar un banc amb la vostra pròpia clau d'Enable Banking, només de lectura. Google Pay no és compatible.
 
 ## 🔒 Seguretat de les vostres dades
 
